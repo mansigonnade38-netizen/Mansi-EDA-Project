@@ -39,5 +39,4 @@ Inside project folder:
 ```bash
 cd EDA_Project
 =======
-# CodeAlpha-EDA_Project
->>>>>>> 407ac9b851397ed0203a72d861589b796f562be9
+
